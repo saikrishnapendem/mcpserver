@@ -1,8 +1,0 @@
-{
-  "name": "mail-server",
-  "version": "1.0.0",
-  "transport": {
-    "type": "http",
-    "url": "http://localhost:1802/mcp"
-  }
-}
